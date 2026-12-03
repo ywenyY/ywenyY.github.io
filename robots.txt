@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://ywenyy.github.io/sitemap.xml
