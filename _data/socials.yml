@@ -1,8 +1,8 @@
 # Social links shown at the bottom of the about page, in this order.
 # See https://github.com/george-gca/jekyll-socials for all supported keys.
-# email: # your email address
+email: wenyilas@outlook.com
 github_username: ywenyY
-# scholar_userid: # Google Scholar ID (the part after "user=" in your profile URL)
-# orcid_id: # ORCID iD, e.g. 0000-0000-0000-0000
+scholar_userid: oQXJrRYAAAAJ
+orcid_id: 0009-0006-3018-4113
 # linkedin_username:
 # cv_pdf: /assets/pdf/cv.pdf # path to your CV PDF

@@ -2,11 +2,11 @@
 layout: about
 title: about
 permalink: /
-subtitle: Brunel University London &amp; Chongqing University of Posts and Telecommunications
+subtitle: PhD, Brunel University of London
 
 profile:
   align: right
-  image: # put a photo at assets/img/prof_pic.jpg and write prof_pic.jpg here
+  image: prof_pic.jpg
   image_circular: false
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
@@ -19,7 +19,7 @@ latest_posts:
   enabled: false
 ---
 
-I work on **modulo analogue-to-digital converters (modulo ADCs)** for high-dynamic-range signal acquisition. A conventional ADC clips any input that exceeds its full-scale range, and the clipped amplitude cannot be recovered afterwards. A modulo ADC folds out-of-range excursions back into the converter window and reconstructs the original signal digitally. My PhD research, carried out at Brunel University London jointly with Chongqing University of Posts and Telecommunications, covers the recovery theory, the quantisation design, and the hardware realisation of such systems.
+I work on **modulo analogue-to-digital converters (modulo ADCs)** for high-dynamic-range signal acquisition. A conventional ADC clips any input that exceeds its full-scale range, and the clipped amplitude cannot be recovered afterwards. A modulo ADC folds out-of-range excursions back into the converter window and reconstructs the original signal digitally. I received my PhD in Electronic and Electrical Engineering from Brunel University of London in 2026, in a joint programme with Chongqing University of Posts and Telecommunications. My doctoral research covers the recovery theory, the quantisation design, and the hardware realisation of such systems.
 
 **Research interests**
 
