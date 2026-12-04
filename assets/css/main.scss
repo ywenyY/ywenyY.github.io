@@ -79,3 +79,36 @@ h1, h2, h3, h4, h5, h6, .post-title {
 .profile img {
   border-radius: 0 !important;
 }
+
+/* ---- homepage layout ---- */
+body { padding-top: 0 !important; }
+.post-header { margin-top: 3.5rem; }
+.post-header .post-title { font-size: 2.6rem; }
+.post-header .desc { color: var(--global-text-color-light); font-style: italic; }
+.profile { width: 36% !important; margin-left: 1.5rem; }
+.motto {
+  clear: both;
+  margin: 2.2rem 0 1.8rem;
+  padding: 0.2rem 0 0.2rem 1.2rem;
+  border-left: 2px solid #000;
+  font-size: 1.1rem;
+  line-height: 1.75;
+}
+.motto .motto-zh { display: block; margin-top: 0.4rem; font-style: normal; color: var(--global-text-color-light); letter-spacing: 0.15em; }
+.stats {
+  display: flex;
+  gap: 0;
+  margin: 0 0 2.5rem;
+  border-top: 1px solid var(--global-divider-color);
+  border-bottom: 1px solid var(--global-divider-color);
+}
+.stats > div { flex: 1; text-align: center; padding: 1rem 0.5rem; }
+.stats > div + div { border-left: 1px solid var(--global-divider-color); }
+.stats .num { display: block; font-size: 1.9rem; font-weight: 500; line-height: 1.2; }
+.stats .lbl { display: block; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--global-text-color-light); }
+.section-title { margin-top: 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid #000; }
+.pub-group { font-size: 1.15rem; margin: 1.6rem 0 0.4rem; color: var(--global-text-color-light); font-style: italic; }
+@media (max-width: 576px) {
+  .profile { width: 100% !important; margin-left: 0; }
+  .stats .num { font-size: 1.5rem; }
+}
