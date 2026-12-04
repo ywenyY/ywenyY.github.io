@@ -54,6 +54,27 @@ a:hover {
   text-decoration: underline;
 }
 
+/* typography: Source Serif 4 throughout */
+body,
+h1, h2, h3, h4, h5, h6,
+.navbar,
+.post-title,
+.publications,
+.btn {
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif !important;
+}
+
+body {
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  font-weight: 400;
+}
+
+h1, h2, h3, h4, h5, h6, .post-title {
+  font-weight: 500 !important;
+  letter-spacing: 0.01em;
+}
+
 /* square profile photo, no rounded corners */
 .profile img {
   border-radius: 0 !important;
