@@ -28,12 +28,6 @@ I received my PhD from Brunel University of London in 2026, in a joint programme
   <span class="motto-zh">虽不能至，心向往之。</span>
 </blockquote>
 
-<div class="stats">
-  <div><span class="num">5</span><span class="lbl">journal articles</span></div>
-  <div><span class="num">7</span><span class="lbl">conference papers</span></div>
-  <div><span class="num">2026</span><span class="lbl">PhD conferred</span></div>
-</div>
-
 <h2 class="section-title">Publications</h2>
 
 <h3 class="pub-group">Journal articles</h3>
