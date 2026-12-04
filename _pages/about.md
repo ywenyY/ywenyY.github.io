@@ -8,6 +8,10 @@ profile:
   align: right
   image: prof_pic.jpg
   image_circular: false
+  more_info: >
+    <p class="contact-line"><i class="fa-solid fa-envelope"></i> <a href="mailto:wenyilas@outlook.com">wenyilas@outlook.com</a></p>
+    <p class="contact-line"><i class="fa-solid fa-envelope"></i> <a href="mailto:jssicayan@gmail.com">jssicayan@gmail.com</a></p>
+    <p class="contact-line"><i class="ai ai-google-scholar"></i> <a href="https://scholar.google.com/citations?user=oQXJrRYAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a></p>
 
 selected_papers: false
 social: true

@@ -100,3 +100,13 @@ body { padding-top: 0 !important; }
 @media (max-width: 576px) {
   .profile { width: 100% !important; margin-left: 0; }
 }
+
+/* contact block under the profile photo */
+.profile .more-info { margin-top: 0.8rem; text-align: left; font-size: 0.95rem; line-height: 1.5; }
+.profile .more-info p.contact-line { margin: 0.15rem 0; white-space: nowrap; }
+.profile .more-info i { width: 1.2em; text-align: center; color: #000; }
+.profile .more-info a { color: #000; }
+
+/* hide the site footer (copyright / powered-by line) */
+footer, footer.fixed-bottom, footer.sticky-bottom { display: none !important; }
+body { padding-bottom: 0 !important; }
